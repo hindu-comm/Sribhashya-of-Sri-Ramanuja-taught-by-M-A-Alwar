@@ -1,6 +1,6 @@
 # Missing Transcripts — Sribhashya of Sri Ramanuja taught by M. A. Alwar श्रीभाष्यम् आळ्वारतः
 
-Videos/episodes lacking reliable YouTube transcripts (**295** missing out of **415** total; **120** archived).
+Videos/episodes lacking reliable YouTube transcripts (**288** missing out of **415** total; **127** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/playlist?list=PLog-e7pBcwcmujBd-ysoRWvaMvNyyDSQJ
@@ -10,11 +10,10 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Misdetected caption language | 215 |
-| Not fetched | 52 |
-| Transcripts disabled on YouTube | 28 |
+| Misdetected caption language | 258 |
+| Transcripts disabled on YouTube | 30 |
 
-## Misdetected caption language (215)
+## Misdetected caption language (258)
 
 - [ ] `VdE_eJu8ii0` | - | 48:07 | [Sribhashyam Class 432](https://www.youtube.com/watch?v=VdE_eJu8ii0) — available=[en]
 - [ ] `oYOs6gs9Qwc` | - | 42:23 | [Sribhashyam Class 431](https://www.youtube.com/watch?v=oYOs6gs9Qwc) — available=[ar]
@@ -82,6 +81,49 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `T1J08ZY5jzQ` | - | 1:11:11 | [Sribhashyam Class 276](https://www.youtube.com/watch?v=T1J08ZY5jzQ) — available=[en]
 - [ ] `2NpTn-2b1Us` | - | 1:07:23 | [Sribhashyam Class 275](https://www.youtube.com/watch?v=2NpTn-2b1Us) — available=[en]
 - [ ] `bGhqo8q253s` | - | 49:59 | [Sribhashyam Class 274](https://www.youtube.com/watch?v=bGhqo8q253s) — available=[en]
+- [ ] `KxrNy3BRFwA` | - | 1:03:22 | [Sribhashyam Class 273](https://www.youtube.com/watch?v=KxrNy3BRFwA) — available=[en]
+- [ ] `p3fpDFWOD9U` | - | 1:18:50 | [Sribhashyam Class 272](https://www.youtube.com/watch?v=p3fpDFWOD9U) — available=[en]
+- [ ] `a4gDW1s-6wo` | - | 58:57 | [Sribhashyam Class 271: itaravyapadeśa adhikaraṇam](https://www.youtube.com/watch?v=a4gDW1s-6wo) — available=[en]
+- [ ] `pRbazF6yl5Y` | - | 1:12:26 | [Sribhashyam Class 270: ārambhaṇāḍhikaraṇam](https://www.youtube.com/watch?v=pRbazF6yl5Y) — available=[en]
+- [ ] `SCc92LWgkuA` | - | 1:10:38 | [Sribhashyam Class 269](https://www.youtube.com/watch?v=SCc92LWgkuA) — available=[en]
+- [ ] `-HjyoVM5YVo` | - | 1:07:36 | [Sribhashyam Class 268](https://www.youtube.com/watch?v=-HjyoVM5YVo) — available=[en]
+- [ ] `KQntHaBWf8g` | - | 1:11:09 | [Sribhashyam Class 267](https://www.youtube.com/watch?v=KQntHaBWf8g) — available=[en]
+- [ ] `zGgD5fVElWM` | - | 1:02:23 | [Sribhashyam Class 266](https://www.youtube.com/watch?v=zGgD5fVElWM) — available=[en]
+- [ ] `dnfpg-_QxJM` | - | 1:05:02 | [Sribhashyam Class 265](https://www.youtube.com/watch?v=dnfpg-_QxJM) — available=[en]
+- [ ] `yjuwGeqIBJA` | - | 1:05:10 | [Sribhashyam Class 264](https://www.youtube.com/watch?v=yjuwGeqIBJA) — available=[en]
+- [ ] `hmJzwqTlRJg` | - | 57:00 | [Sribhashyam Class 263](https://www.youtube.com/watch?v=hmJzwqTlRJg) — available=[en]
+- [ ] `zPPsVWVOXxI` | - | 1:02:57 | [Sribhashyam Class 262](https://www.youtube.com/watch?v=zPPsVWVOXxI) — available=[en]
+- [ ] `TIDYBWCs8io` | - | 44:11 | [Sribhashyam Class 261](https://www.youtube.com/watch?v=TIDYBWCs8io) — available=[en]
+- [ ] `r3zNDJMuX-M` | - | 48:28 | [Sribhashyam Class 259](https://www.youtube.com/watch?v=r3zNDJMuX-M) — available=[en]
+- [ ] `fKjh9TWeUdQ` | - | 54:17 | [Sribhashyam Class 258](https://www.youtube.com/watch?v=fKjh9TWeUdQ) — available=[en]
+- [ ] `_E06RJ94T-c` | - | 50:02 | [Sribhashyam Class 257](https://www.youtube.com/watch?v=_E06RJ94T-c) — available=[en]
+- [ ] `5clAWqZJ9rQ` | - | 58:14 | [Sribhashyam Class 256](https://www.youtube.com/watch?v=5clAWqZJ9rQ) — available=[en]
+- [ ] `8BzeoVo4lpM` | - | 52:07 | [Sribhashyam Class 255](https://www.youtube.com/watch?v=8BzeoVo4lpM) — available=[en]
+- [ ] `OTNS7CINrLM` | - | 54:08 | [Sribhashyam Class 254](https://www.youtube.com/watch?v=OTNS7CINrLM) — available=[en]
+- [ ] `xb34DTy7E3A` | - | 52:55 | [Sribhashyam Class 253](https://www.youtube.com/watch?v=xb34DTy7E3A) — available=[en]
+- [ ] `Cyda4ZIhv70` | - | 1:06:49 | [Sribhashyam Class 252](https://www.youtube.com/watch?v=Cyda4ZIhv70) — available=[en]
+- [ ] `shbO3joy1xs` | - | 1:00:00 | [Sribhashyam Class 251](https://www.youtube.com/watch?v=shbO3joy1xs) — available=[en]
+- [ ] `dqqR27qYxCI` | - | 59:43 | [SriBhashyam Class 250](https://www.youtube.com/watch?v=dqqR27qYxCI) — available=[en]
+- [ ] `CeUuWXqy2pk` | - | 1:05:31 | [SriBhashyam Class 249](https://www.youtube.com/watch?v=CeUuWXqy2pk) — available=[en]
+- [ ] `XefzyUjtGq4` | - | 52:47 | [Sribhashyam Class 248a](https://www.youtube.com/watch?v=XefzyUjtGq4) — available=[en]
+- [ ] `7RQ1bM2jJLc` | - | 43:57 | [Sribhashyam Class 247](https://www.youtube.com/watch?v=7RQ1bM2jJLc) — available=[en]
+- [ ] `AzSHdsIHWeY` | - | 1:11:07 | [Sribhashyam Class 246](https://www.youtube.com/watch?v=AzSHdsIHWeY) — available=[en]
+- [ ] `BNGzDrYGMgc` | - | 53:01 | [SriBhashyam Class 245](https://www.youtube.com/watch?v=BNGzDrYGMgc) — available=[en]
+- [ ] `MqsT10n5eYQ` | - | 46:19 | [Sribhashyam Class 244](https://www.youtube.com/watch?v=MqsT10n5eYQ) — available=[en]
+- [ ] `5ORPwtojEIw` | - | 56:49 | [Sribhashyam Class 243](https://www.youtube.com/watch?v=5ORPwtojEIw) — available=[en]
+- [ ] `qSppVFRxpxU` | - | 1:07:26 | [Sribhashyam Class 242](https://www.youtube.com/watch?v=qSppVFRxpxU) — available=[en]
+- [ ] `4O8I-D9in7I` | - | 41:35 | [Sribhashyam Class 241](https://www.youtube.com/watch?v=4O8I-D9in7I) — available=[en]
+- [ ] `QrH2nM0LHao` | - | 1:09:43 | [Sribhashyam Class 240](https://www.youtube.com/watch?v=QrH2nM0LHao) — available=[en]
+- [ ] `b6Rs0bvuWSQ` | - | 1:00:46 | [SriBhashyam Class 238](https://www.youtube.com/watch?v=b6Rs0bvuWSQ) — available=[en]
+- [ ] `4InAfpDXlQQ` | - | 1:01:08 | [Sribhashyam Class 237](https://www.youtube.com/watch?v=4InAfpDXlQQ) — available=[en]
+- [ ] `glsYvm9Etc8` | - | 1:04:03 | [Sribhashyam Class 236](https://www.youtube.com/watch?v=glsYvm9Etc8) — available=[en]
+- [ ] `FXhlD41cs5I` | - | 36:05 | [Sribhashyam Class 235](https://www.youtube.com/watch?v=FXhlD41cs5I) — available=[en]
+- [ ] `pEjjS67hDs4` | - | 34:56 | [Sribhashyam  Class 234](https://www.youtube.com/watch?v=pEjjS67hDs4) — available=[en]
+- [ ] `npJ6--JzV6Q` | - | 57:05 | [Sribhashyam Class 233](https://www.youtube.com/watch?v=npJ6--JzV6Q) — available=[en]
+- [ ] `XIRF1QY3iq0` | - | 46:32 | [Sribhashyam Class 232](https://www.youtube.com/watch?v=XIRF1QY3iq0) — available=[en]
+- [ ] `_Hna49FR5xQ` | - | 53:51 | [SriBhashyam Class 231](https://www.youtube.com/watch?v=_Hna49FR5xQ) — available=[en]
+- [ ] `qrQ-95sU3Jw` | - | 54:56 | [Sribhashyam Class 230](https://www.youtube.com/watch?v=qrQ-95sU3Jw) — available=[en]
+- [ ] `LY_mKppdWTA` | - | 1:08:16 | [Sribhashyam Class 229](https://www.youtube.com/watch?v=LY_mKppdWTA) — available=[en]
 - [ ] `PhB9Cjctx4s` | - | 1:05:29 | [Sribhashyam 5](https://www.youtube.com/watch?v=PhB9Cjctx4s) — available=[ar,bn,de-DE,en,es-US,fr-FR,hi,id,it,iw,ja,ko,ml,nl-NL,pa,pl,pt-BR,ru,ta,te,uk]
 - [ ] `2tfLCeTZ3oM` | - | 1:02:16 | [Sribhashyam 4](https://www.youtube.com/watch?v=2tfLCeTZ3oM) — available=[en]
 - [ ] `pwKGMmV9VS8` | - | 1:04:21 | [Sribhashyam 6](https://www.youtube.com/watch?v=pwKGMmV9VS8) — available=[en]
@@ -232,63 +274,10 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `pBPZkIrH3zo` | - | 1:06:15 | [Sribhashyam Class 7](https://www.youtube.com/watch?v=pBPZkIrH3zo) — available=[en]
 - [ ] `iFih115jjeQ` | - | 1:05:29 | [Sribhashyam Class 5](https://www.youtube.com/watch?v=iFih115jjeQ) — available=[en]
 
-## Not fetched (52)
+## Transcripts disabled on YouTube (30)
 
-- [ ] `4pqE8dwyjZU` | - | - | [Sribhashyam Class 453](https://www.youtube.com/watch?v=4pqE8dwyjZU) — Raw caption JSON not fetched
-- [ ] `slVC_kpLp_A` | - | - | [Sribhashyam Class 452](https://www.youtube.com/watch?v=slVC_kpLp_A) — Raw caption JSON not fetched
-- [ ] `pH-wpWoRbuI` | - | - | [Sribhashyam Class 451](https://www.youtube.com/watch?v=pH-wpWoRbuI) — Raw caption JSON not fetched
-- [ ] `bZwAEJSXdYQ` | - | - | [Sribhashyam Class 450](https://www.youtube.com/watch?v=bZwAEJSXdYQ) — Raw caption JSON not fetched
-- [ ] `wjsKMz_O-9I` | - | - | [Sribhashyam Class 449](https://www.youtube.com/watch?v=wjsKMz_O-9I) — Raw caption JSON not fetched
-- [ ] `LENydUhsJgM` | - | - | [Sribhashyam Class 448](https://www.youtube.com/watch?v=LENydUhsJgM) — Raw caption JSON not fetched
-- [ ] `sIhFcMWaIqw` | - | - | [Sribhashyam Class 447](https://www.youtube.com/watch?v=sIhFcMWaIqw) — Raw caption JSON not fetched
-- [ ] `KxrNy3BRFwA` | - | - | [Sribhashyam Class 273](https://www.youtube.com/watch?v=KxrNy3BRFwA) — Raw caption JSON not fetched
-- [ ] `p3fpDFWOD9U` | - | - | [Sribhashyam Class 272](https://www.youtube.com/watch?v=p3fpDFWOD9U) — Raw caption JSON not fetched
-- [ ] `a4gDW1s-6wo` | - | - | [Sribhashyam Class 271: itaravyapadeśa adhikaraṇam](https://www.youtube.com/watch?v=a4gDW1s-6wo) — Raw caption JSON not fetched
-- [ ] `pRbazF6yl5Y` | - | - | [Sribhashyam Class 270: ārambhaṇāḍhikaraṇam](https://www.youtube.com/watch?v=pRbazF6yl5Y) — Raw caption JSON not fetched
-- [ ] `SCc92LWgkuA` | - | - | [Sribhashyam Class 269](https://www.youtube.com/watch?v=SCc92LWgkuA) — Raw caption JSON not fetched
-- [ ] `-HjyoVM5YVo` | - | - | [Sribhashyam Class 268](https://www.youtube.com/watch?v=-HjyoVM5YVo) — Raw caption JSON not fetched
-- [ ] `KQntHaBWf8g` | - | - | [Sribhashyam Class 267](https://www.youtube.com/watch?v=KQntHaBWf8g) — Raw caption JSON not fetched
-- [ ] `zGgD5fVElWM` | - | - | [Sribhashyam Class 266](https://www.youtube.com/watch?v=zGgD5fVElWM) — Raw caption JSON not fetched
-- [ ] `dnfpg-_QxJM` | - | - | [Sribhashyam Class 265](https://www.youtube.com/watch?v=dnfpg-_QxJM) — Raw caption JSON not fetched
-- [ ] `yjuwGeqIBJA` | - | - | [Sribhashyam Class 264](https://www.youtube.com/watch?v=yjuwGeqIBJA) — Raw caption JSON not fetched
-- [ ] `hmJzwqTlRJg` | - | - | [Sribhashyam Class 263](https://www.youtube.com/watch?v=hmJzwqTlRJg) — Raw caption JSON not fetched
-- [ ] `zPPsVWVOXxI` | - | - | [Sribhashyam Class 262](https://www.youtube.com/watch?v=zPPsVWVOXxI) — Raw caption JSON not fetched
-- [ ] `TIDYBWCs8io` | - | - | [Sribhashyam Class 261](https://www.youtube.com/watch?v=TIDYBWCs8io) — Raw caption JSON not fetched
-- [ ] `oYVXPPSDCiQ` | - | - | [Sribhashyam Class 260](https://www.youtube.com/watch?v=oYVXPPSDCiQ) — Raw caption JSON not fetched
-- [ ] `r3zNDJMuX-M` | - | - | [Sribhashyam Class 259](https://www.youtube.com/watch?v=r3zNDJMuX-M) — Raw caption JSON not fetched
-- [ ] `fKjh9TWeUdQ` | - | - | [Sribhashyam Class 258](https://www.youtube.com/watch?v=fKjh9TWeUdQ) — Raw caption JSON not fetched
-- [ ] `_E06RJ94T-c` | - | - | [Sribhashyam Class 257](https://www.youtube.com/watch?v=_E06RJ94T-c) — Raw caption JSON not fetched
-- [ ] `5clAWqZJ9rQ` | - | - | [Sribhashyam Class 256](https://www.youtube.com/watch?v=5clAWqZJ9rQ) — Raw caption JSON not fetched
-- [ ] `8BzeoVo4lpM` | - | - | [Sribhashyam Class 255](https://www.youtube.com/watch?v=8BzeoVo4lpM) — Raw caption JSON not fetched
-- [ ] `OTNS7CINrLM` | - | - | [Sribhashyam Class 254](https://www.youtube.com/watch?v=OTNS7CINrLM) — Raw caption JSON not fetched
-- [ ] `xb34DTy7E3A` | - | - | [Sribhashyam Class 253](https://www.youtube.com/watch?v=xb34DTy7E3A) — Raw caption JSON not fetched
-- [ ] `Cyda4ZIhv70` | - | - | [Sribhashyam Class 252](https://www.youtube.com/watch?v=Cyda4ZIhv70) — Raw caption JSON not fetched
-- [ ] `shbO3joy1xs` | - | - | [Sribhashyam Class 251](https://www.youtube.com/watch?v=shbO3joy1xs) — Raw caption JSON not fetched
-- [ ] `dqqR27qYxCI` | - | - | [SriBhashyam Class 250](https://www.youtube.com/watch?v=dqqR27qYxCI) — Raw caption JSON not fetched
-- [ ] `CeUuWXqy2pk` | - | - | [SriBhashyam Class 249](https://www.youtube.com/watch?v=CeUuWXqy2pk) — Raw caption JSON not fetched
-- [ ] `XefzyUjtGq4` | - | - | [Sribhashyam Class 248a](https://www.youtube.com/watch?v=XefzyUjtGq4) — Raw caption JSON not fetched
-- [ ] `7RQ1bM2jJLc` | - | - | [Sribhashyam Class 247](https://www.youtube.com/watch?v=7RQ1bM2jJLc) — Raw caption JSON not fetched
-- [ ] `AzSHdsIHWeY` | - | - | [Sribhashyam Class 246](https://www.youtube.com/watch?v=AzSHdsIHWeY) — Raw caption JSON not fetched
-- [ ] `BNGzDrYGMgc` | - | - | [SriBhashyam Class 245](https://www.youtube.com/watch?v=BNGzDrYGMgc) — Raw caption JSON not fetched
-- [ ] `MqsT10n5eYQ` | - | - | [Sribhashyam Class 244](https://www.youtube.com/watch?v=MqsT10n5eYQ) — Raw caption JSON not fetched
-- [ ] `5ORPwtojEIw` | - | - | [Sribhashyam Class 243](https://www.youtube.com/watch?v=5ORPwtojEIw) — Raw caption JSON not fetched
-- [ ] `qSppVFRxpxU` | - | - | [Sribhashyam Class 242](https://www.youtube.com/watch?v=qSppVFRxpxU) — Raw caption JSON not fetched
-- [ ] `4O8I-D9in7I` | - | - | [Sribhashyam Class 241](https://www.youtube.com/watch?v=4O8I-D9in7I) — Raw caption JSON not fetched
-- [ ] `QrH2nM0LHao` | - | - | [Sribhashyam Class 240](https://www.youtube.com/watch?v=QrH2nM0LHao) — Raw caption JSON not fetched
-- [ ] `fYlbhJbA-0E` | - | - | [Sribhashyam Class 239](https://www.youtube.com/watch?v=fYlbhJbA-0E) — Raw caption JSON not fetched
-- [ ] `b6Rs0bvuWSQ` | - | - | [SriBhashyam Class 238](https://www.youtube.com/watch?v=b6Rs0bvuWSQ) — Raw caption JSON not fetched
-- [ ] `4InAfpDXlQQ` | - | - | [Sribhashyam Class 237](https://www.youtube.com/watch?v=4InAfpDXlQQ) — Raw caption JSON not fetched
-- [ ] `glsYvm9Etc8` | - | - | [Sribhashyam Class 236](https://www.youtube.com/watch?v=glsYvm9Etc8) — Raw caption JSON not fetched
-- [ ] `FXhlD41cs5I` | - | - | [Sribhashyam Class 235](https://www.youtube.com/watch?v=FXhlD41cs5I) — Raw caption JSON not fetched
-- [ ] `pEjjS67hDs4` | - | - | [Sribhashyam  Class 234](https://www.youtube.com/watch?v=pEjjS67hDs4) — Raw caption JSON not fetched
-- [ ] `npJ6--JzV6Q` | - | - | [Sribhashyam Class 233](https://www.youtube.com/watch?v=npJ6--JzV6Q) — Raw caption JSON not fetched
-- [ ] `XIRF1QY3iq0` | - | - | [Sribhashyam Class 232](https://www.youtube.com/watch?v=XIRF1QY3iq0) — Raw caption JSON not fetched
-- [ ] `_Hna49FR5xQ` | - | - | [SriBhashyam Class 231](https://www.youtube.com/watch?v=_Hna49FR5xQ) — Raw caption JSON not fetched
-- [ ] `qrQ-95sU3Jw` | - | - | [Sribhashyam Class 230](https://www.youtube.com/watch?v=qrQ-95sU3Jw) — Raw caption JSON not fetched
-- [ ] `LY_mKppdWTA` | - | - | [Sribhashyam Class 229](https://www.youtube.com/watch?v=LY_mKppdWTA) — Raw caption JSON not fetched
-
-## Transcripts disabled on YouTube (28)
-
+- [ ] `oYVXPPSDCiQ` | - | 50:27 | [Sribhashyam Class 260](https://www.youtube.com/watch?v=oYVXPPSDCiQ) — TranscriptsDisabled
+- [ ] `fYlbhJbA-0E` | - | 1:07:45 | [Sribhashyam Class 239](https://www.youtube.com/watch?v=fYlbhJbA-0E) — TranscriptsDisabled
 - [ ] `qBqKo_Jl3rY` | - | 33:10 | [Sribhashyam Class 196](https://www.youtube.com/watch?v=qBqKo_Jl3rY) — TranscriptsDisabled
 - [ ] `O6O7RPZTfog` | - | 23:41 | [Sribhashyam Class 226](https://www.youtube.com/watch?v=O6O7RPZTfog) — TranscriptsDisabled
 - [ ] `k_kkVrrf6Z4` | - | 50:56 | [Sribhashyam Class 220](https://www.youtube.com/watch?v=k_kkVrrf6Z4) — TranscriptsDisabled
