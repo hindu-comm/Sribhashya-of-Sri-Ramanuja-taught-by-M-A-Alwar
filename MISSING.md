@@ -1,6 +1,6 @@
 # Missing Transcripts — Sribhashya of Sri Ramanuja taught by M. A. Alwar श्रीभाष्यम् आळ्वारतः
 
-Videos/episodes lacking reliable YouTube transcripts (**284** missing out of **415** total; **131** archived).
+Videos/episodes lacking reliable YouTube transcripts (**278** missing out of **415** total; **137** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/playlist?list=PLog-e7pBcwcmujBd-ysoRWvaMvNyyDSQJ
@@ -10,10 +10,10 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Misdetected caption language | 254 |
+| Misdetected caption language | 248 |
 | Transcripts disabled on YouTube | 30 |
 
-## Misdetected caption language (254)
+## Misdetected caption language (248)
 
 - [ ] `VdE_eJu8ii0` | - | 48:07 | [Sribhashyam Class 432](https://www.youtube.com/watch?v=VdE_eJu8ii0) — available=[en]
 - [ ] `oYOs6gs9Qwc` | - | 42:23 | [Sribhashyam Class 431](https://www.youtube.com/watch?v=oYOs6gs9Qwc) — available=[ar]
@@ -49,12 +49,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `8GlQY59eeSE` | - | 57:08 | [Sribhashyam Class 365](https://www.youtube.com/watch?v=8GlQY59eeSE) — available=[en]
 - [ ] `uUAof9z5NDk` | - | 1:00:17 | [Sribhashyam Class 364](https://www.youtube.com/watch?v=uUAof9z5NDk) — available=[en]
 - [ ] `GWZkspRTEPM` | - | 51:40 | [Sribhashyam Class 363](https://www.youtube.com/watch?v=GWZkspRTEPM) — available=[en]
-- [ ] `jWV6-FdnEmc` | - | 1:06:13 | [Sribhashyam Class 308](https://www.youtube.com/watch?v=jWV6-FdnEmc) — available=[hi]
-- [ ] `0A5PWeOiYSg` | - | 55:33 | [Sribhashyam Class 307](https://www.youtube.com/watch?v=0A5PWeOiYSg) — available=[en]
-- [ ] `wc6VnJj6kfU` | - | 56:44 | [Sribhashyam Class 306](https://www.youtube.com/watch?v=wc6VnJj6kfU) — available=[en]
-- [ ] `xm-vUf-MoWw` | - | 1:04:46 | [Sribhashyam Class 305](https://www.youtube.com/watch?v=xm-vUf-MoWw) — available=[en]
-- [ ] `jE4qJgLRKEU` | - | 1:00:26 | [Sribhashyam Class 304](https://www.youtube.com/watch?v=jE4qJgLRKEU) — available=[en]
-- [ ] `pD9sgfsH53w` | - | 1:00:51 | [Sribhashyam Class 303](https://www.youtube.com/watch?v=pD9sgfsH53w) — available=[en]
 - [ ] `3S6VLy0DlEc` | - | 1:11:36 | [Sribhashyam Class 302](https://www.youtube.com/watch?v=3S6VLy0DlEc) — available=[en]
 - [ ] `GLXfSFmTPXE` | - | 54:56 | [Sribhashyam Class 301](https://www.youtube.com/watch?v=GLXfSFmTPXE) — available=[en]
 - [ ] `ayAKkwO__Ow` | - | 1:01:56 | [Sribhashyam Class 299](https://www.youtube.com/watch?v=ayAKkwO__Ow) — available=[en]
