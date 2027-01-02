@@ -1,6 +1,6 @@
 # Missing Transcripts — Sribhashya of Sri Ramanuja taught by M. A. Alwar श्रीभाष्यम् आळ्वारतः
 
-Videos/episodes lacking reliable YouTube transcripts (**252** missing out of **415** total; **163** archived).
+Videos/episodes lacking reliable YouTube transcripts (**251** missing out of **415** total; **164** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/playlist?list=PLog-e7pBcwcmujBd-ysoRWvaMvNyyDSQJ
@@ -10,10 +10,10 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Misdetected caption language | 222 |
+| Misdetected caption language | 221 |
 | Transcripts disabled on YouTube | 30 |
 
-## Misdetected caption language (222)
+## Misdetected caption language (221)
 
 - [ ] `VdE_eJu8ii0` | - | 48:07 | [Sribhashyam Class 432](https://www.youtube.com/watch?v=VdE_eJu8ii0) — available=[en]
 - [ ] `oYOs6gs9Qwc` | - | 42:23 | [Sribhashyam Class 431](https://www.youtube.com/watch?v=oYOs6gs9Qwc) — available=[ar]
@@ -49,7 +49,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `8GlQY59eeSE` | - | 57:08 | [Sribhashyam Class 365](https://www.youtube.com/watch?v=8GlQY59eeSE) — available=[en]
 - [ ] `uUAof9z5NDk` | - | 1:00:17 | [Sribhashyam Class 364](https://www.youtube.com/watch?v=uUAof9z5NDk) — available=[en]
 - [ ] `GWZkspRTEPM` | - | 51:40 | [Sribhashyam Class 363](https://www.youtube.com/watch?v=GWZkspRTEPM) — available=[en]
-- [ ] `SCc92LWgkuA` | - | 1:10:38 | [Sribhashyam Class 269](https://www.youtube.com/watch?v=SCc92LWgkuA) — available=[en]
 - [ ] `-HjyoVM5YVo` | - | 1:07:36 | [Sribhashyam Class 268](https://www.youtube.com/watch?v=-HjyoVM5YVo) — available=[en]
 - [ ] `KQntHaBWf8g` | - | 1:11:09 | [Sribhashyam Class 267](https://www.youtube.com/watch?v=KQntHaBWf8g) — available=[en]
 - [ ] `zGgD5fVElWM` | - | 1:02:23 | [Sribhashyam Class 266](https://www.youtube.com/watch?v=zGgD5fVElWM) — available=[en]
