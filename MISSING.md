@@ -1,6 +1,6 @@
 # Missing Transcripts — Sribhashya of Sri Ramanuja taught by M. A. Alwar श्रीभाष्यम् आळ्वारतः
 
-Videos/episodes lacking reliable YouTube transcripts (**266** missing out of **415** total; **149** archived).
+Videos/episodes lacking reliable YouTube transcripts (**264** missing out of **415** total; **151** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/playlist?list=PLog-e7pBcwcmujBd-ysoRWvaMvNyyDSQJ
@@ -11,14 +11,14 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 | Reason | Count |
 |---|---:|
 | Garbled / hallucinated ASR | 1 |
-| Misdetected caption language | 235 |
+| Misdetected caption language | 233 |
 | Transcripts disabled on YouTube | 30 |
 
 ## Garbled / hallucinated ASR (1)
 
 - [ ] `cZCzR9fROJI` | - | 52:06 | [Sribhashyam Class 285](https://www.youtube.com/watch?v=cZCzR9fROJI) — ta: repeated token 'karma'
 
-## Misdetected caption language (235)
+## Misdetected caption language (233)
 
 - [ ] `VdE_eJu8ii0` | - | 48:07 | [Sribhashyam Class 432](https://www.youtube.com/watch?v=VdE_eJu8ii0) — available=[en]
 - [ ] `oYOs6gs9Qwc` | - | 42:23 | [Sribhashyam Class 431](https://www.youtube.com/watch?v=oYOs6gs9Qwc) — available=[ar]
@@ -54,8 +54,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `8GlQY59eeSE` | - | 57:08 | [Sribhashyam Class 365](https://www.youtube.com/watch?v=8GlQY59eeSE) — available=[en]
 - [ ] `uUAof9z5NDk` | - | 1:00:17 | [Sribhashyam Class 364](https://www.youtube.com/watch?v=uUAof9z5NDk) — available=[en]
 - [ ] `GWZkspRTEPM` | - | 51:40 | [Sribhashyam Class 363](https://www.youtube.com/watch?v=GWZkspRTEPM) — available=[en]
-- [ ] `OqZGnsAY9mY` | - | 1:13:38 | [Sribhashyam Class 283](https://www.youtube.com/watch?v=OqZGnsAY9mY) — available=[en]
-- [ ] `noyipGEYG1A` | - | 1:13:43 | [Sribhashyam Class 281](https://www.youtube.com/watch?v=noyipGEYG1A) — available=[en]
 - [ ] `302pkY4FVrQ` | - | 54:54 | [Sribhashyam Class 280](https://www.youtube.com/watch?v=302pkY4FVrQ) — available=[en]
 - [ ] `sA2EXZvBgNA` | - | 1:13:54 | [Sribhashyam Class 279](https://www.youtube.com/watch?v=sA2EXZvBgNA) — available=[en]
 - [ ] `IqDyr43fcEs` | - | 1:07:09 | [Sribhashyam Class 278](https://www.youtube.com/watch?v=IqDyr43fcEs) — available=[hi]
